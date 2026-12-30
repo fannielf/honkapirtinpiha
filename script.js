@@ -44,24 +44,24 @@ if (gardenCarousel) {
 const cabinLightbox = document.querySelector('.cabin-lightbox');
 
 if (cabinLightbox) {
-	const cabinImages = [
-		{ src: 'assets/images/aamupala.jpg', alt: 'Breakfast at Honkapirtin Piha', label: 'Breakfast' },
-		{ src: 'assets/images/parisanky-pirtti.jpg', alt: 'Double room in the summer cabin', label: 'Double room' },
-		{ src: 'assets/images/aitta.jpg', alt: 'Aitta at Honkapirtin Piha', label: 'Aitta' },
-		{ src: 'assets/images/pikku-pirtti.jpg', alt: 'Small room in the summer cabin', label: 'Small room' },
-		{ src: 'assets/images/ulkokeittio.jpg', alt: 'Outdoor kitchen at Honkapirtin Piha', label: 'Outdoor kitchen' },
-		{ src: 'assets/images/sauna.jpg', alt: 'Sauna at Honkapirtin Piha', label: 'Sauna' },
+	const cabinImageSources = [
+		'assets/images/aamupala.jpg',
+		'assets/images/parisanky-pirtti.jpg',
+		'assets/images/aitta.jpg',
+		'assets/images/pikku-pirtti.jpg',
+		'assets/images/ulkokeittio.jpg',
+		'assets/images/sauna.jpg',
 	];
 	const cabinImage = cabinLightbox.querySelector('.cabin-lightbox-image');
 	const cabinCaption = cabinLightbox.querySelector('#cabin-lightbox-caption');
 	let activeCabinImage = 0;
 
 	const showCabinImage = (index) => {
-		activeCabinImage = (index + cabinImages.length) % cabinImages.length;
-		const image = cabinImages[activeCabinImage];
-		cabinImage.src = image.src;
+		activeCabinImage = (index + cabinImageSources.length) % cabinImageSources.length;
+		const image = pageTranslations[document.documentElement.lang].cabinImages[activeCabinImage];
+		cabinImage.src = cabinImageSources[activeCabinImage];
 		cabinImage.alt = image.alt;
-		cabinCaption.textContent = `${activeCabinImage + 1} / ${cabinImages.length} - ${image.label}`;
+		cabinCaption.textContent = `${activeCabinImage + 1} / ${cabinImageSources.length} - ${image.label}`;
 	};
 
 	document.querySelectorAll('[data-cabin-image]').forEach((thumbnail) => {

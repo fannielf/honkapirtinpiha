@@ -1,12 +1,22 @@
 const pageTranslations = {
   fi: {
-    title: 'Honkapirtin Piha | Rauhallinen paikka viipyä',
+    title: 'Honkapirtin Piha | Majoitusta ja puutarha Koskella',
+    description: 'Honkapirtin Piha tarjoaa rauhallista majoitusta, kesäkahvilan ja puutarhaelämyksiä Koskella Tl, Varsinais-Suomessa.',
+    cabinImages: [
+      { alt: 'Aamiainen Honkapirtin Pihalla', label: 'Aamiainen' },
+      { alt: 'Kahden hengen huone kesämökissä', label: 'Kahden hengen huone' },
+      { alt: 'Aitta Honkapirtin Pihalla', label: 'Aitta' },
+      { alt: 'Pieni huone kesämökissä', label: 'Pieni huone' },
+      { alt: 'Ulkokeittiö Honkapirtin Pihalla', label: 'Ulkokeittiö' },
+      { alt: 'Sauna Honkapirtin Pihalla', label: 'Sauna' }
+    ],
     html: {
+      '.language-picker .visually-hidden': 'Kieli',
       '.main-nav a': ['Majoitus', 'Puutarha', 'Näin löydät meidät'],
       '.nav-cta': 'Ota yhteyttä <span aria-hidden="true">↗</span>',
       '.hero .eyebrow': '<span></span> Koski Tl, Lounais-Suomi',
       '.hero h1': 'Honkapirtin Pihalla<br /><em>on tilaa hengittää.</em>',
-      '.hero-intro': 'Kotoisa kesämajoitus, kahvila lampi ja puutarha suomalaisella maaseudulla. Tule yöksi, kahville ja viivy rauhassa.',
+      '.hero-intro': 'Kotoisa kesämajoitus, kahvila, lampi ja puutarha suomalaisella maaseudulla. Tule yöksi, kahville ja viivy rauhassa.',
       '.hero-actions .button': 'Varaa majoitus <span aria-hidden="true">↓</span>',
       '.intro-copy .section-kicker': '01 / Tervetuloa',
       '.intro-copy h2': 'Tervetuloa Honkapirtin Pihalle<br />Koti maaseudun rauhassa.',
@@ -20,9 +30,10 @@ const pageTranslations = {
         'Metsän reunassa on myös oma laavu, jonne voit lähteä retkelle vaikka makkaranpaistoon. Laavulla on mukava pysähtyä luonnon keskelle, tehdä tuli ja nauttia kiireettömästä hetkestä. Retkelle voi lähteä suoraan Honkapirtin pihapiiristä.',
         'Vuonna 2024 hankimme pihalle myös pienen pihasaunan, jonka löylyistä voivat nauttia niin me itse kuin vieraammekin.',
         'Honkapirtille voi tulla juuri sellaisena kuin on. Täällä ei tarvitse suorittaa mitään. Voit yöpyä aitassa, tutustua pihapiiriin ja puutarhaan, lähteä metsäpoluille, retkeillä laavulle, paistaa makkaraa, pulahtaa lammikkoon, lämmitellä saunan löylyissä tai vain istua kaikessa rauhassa ja katsella ympäröivää maalaismaisemaa.',
+        'Jos haluat, meiltä voi tilata myös aamiaisen, kevyen iltapalan tai keittoa. Suunnittelemme yhdessä juuri sinulle sopivan vierailun.',
         'Honkapirtti on pieni pala maaseudun rauhaa, avoin piha ja puutarha, jossa voit pysähtyä hetkeksi. Tervetuloa nauttimaan luonnosta, puutarhasta, maaseudun maisemista ja paikan aidosta tunnelmasta.'
       ],
-      '.intro-note': 'Avoinna<br /><strong>maaliskuusta lokakuuhun</strong>',
+      '.intro-note': 'Avoinna kaudella<br /><strong>1.4.–30.9.</strong><br />isäntäväen ollessa paikalla',
       '.host-copy .section-kicker': '02 / Emäntä',
       '.host-copy h2': 'Olen Tiinu, Honkapirtin Pihan emäntä.',
       '.host-copy p:not(.section-kicker)': [
@@ -76,11 +87,48 @@ const pageTranslations = {
       '.social-row > span': 'Seuraa meitä',
       '.site-footer p:first-of-type': 'Pieni paikka Koskella Tl, Suomessa.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
+    },
+    attributes: {
+      '.brand': { 'aria-label': 'Honkapirtin Pihan etusivu' },
+      '.main-nav': { 'aria-label': 'Päävalikko' },
+      '#language-select': { 'aria-label': 'Valitse kieli' },
+      '.hero-photo': { alt: 'Honkapirtin Pihan lampi' },
+      '.map-embed': { title: 'Honkapirtin Pihan sijainti Google Mapsissa' },
+      '.host-carousel-slide': { alt: ['Tiinu Honkapirtin Pihalla', 'Tiinu Honkapirtin Pihalla', 'Tiinu Honkapirtin Pihalla', 'Tiinu Honkapirtin Pihalla'] },
+      '.garden-carousel': { 'aria-label': 'Kesäkahvilan ja puutarhan kuvia' },
+      '.garden-carousel-slide': { alt: ['Honkapirtin Pihan kyltti', 'Aitta ja lippu Honkapirtin Pihalla', 'Puutarhassa kasvavia kurkkuja', 'Puutarhassa kasvavaa ruohosipulia', 'Kesäkahvila Honkapirtin Pihalla', 'Puutarhan vadelmia', 'Kahvihetki ulkona', 'Sieni lähimetsästä', 'Puutarhassa kasvavia tomaatteja', 'Puutarhan kukka', 'Auringonlasku Honkapirtin Pihalla', 'Puutarhassa kasvava kesäkurpitsa'] },
+      '.compact-photo': { alt: ['Riippumatto Honkapirtin Pihalla', 'Laavu Honkapirtin Pihalla'] },
+      '.stars': { 'aria-label': '4,75 tähteä viidestä' },
+      '.host-carousel': { 'aria-label': 'Kuvia Tiinusta' },
+      '.host-carousel [data-carousel-previous]': { 'aria-label': 'Edellinen kuva' },
+      '.host-carousel-dots': { 'aria-label': 'Valitse kuva' },
+      '.host-carousel .carousel-dot': { 'aria-label': ['Näytä kuva 1', 'Näytä kuva 2', 'Näytä kuva 3', 'Näytä kuva 4'] },
+      '.host-carousel [data-carousel-next]': { 'aria-label': 'Seuraava kuva' },
+      '.garden-carousel [data-garden-previous]': { 'aria-label': 'Edellinen puutarhakuva' },
+      '.garden-carousel [data-garden-next]': { 'aria-label': 'Seuraava puutarhakuva' },
+      '.cabin-gallery': { 'aria-label': 'Kesämökin ja sen ympäristön kuvia' },
+      '.cabin-gallery-thumb': { 'aria-label': ['Näytä aamiaiskuva', 'Näytä kahden hengen huoneen kuva', 'Näytä aitan kuva', 'Näytä pienen huoneen kuva', 'Näytä ulkokeittiön kuva', 'Näytä saunan kuva'] },
+      '.compact-photo-button': { 'aria-label': ['Näytä riippumatto suurempana', 'Näytä laavu suurempana'] },
+      '.review-features': { 'aria-label': 'Vieraiden eniten mainitsemia asioita' },
+      '.cabin-lightbox-close': { 'aria-label': 'Sulje kuvagalleria' },
+      '.cabin-lightbox-content [data-cabin-previous]': { 'aria-label': 'Edellinen kuva' },
+      '.cabin-lightbox-content [data-cabin-next]': { 'aria-label': 'Seuraava kuva' },
+      '.compact-lightbox-close': { 'aria-label': 'Sulje suurennettu kuva' }
     }
   },
   en: {
     title: 'Honkapirtin Piha | A slower place to stay',
+    description: 'Enjoy a peaceful stay, summer cafe and garden at Honkapirtin Piha in Koski Tl, Southwest Finland.',
+    cabinImages: [
+      { alt: 'Breakfast at Honkapirtin Piha', label: 'Breakfast' },
+      { alt: 'Double room in the summer cabin', label: 'Double room' },
+      { alt: 'Aitta at Honkapirtin Piha', label: 'Aitta' },
+      { alt: 'Small room in the summer cabin', label: 'Small room' },
+      { alt: 'Outdoor kitchen at Honkapirtin Piha', label: 'Outdoor kitchen' },
+      { alt: 'Sauna at Honkapirtin Piha', label: 'Sauna' }
+    ],
     html: {
+      '.language-picker .visually-hidden': 'Language',
       '.main-nav a': ['Stay', 'The Garden', 'How to find us'],
       '.nav-cta': 'Get in touch <span aria-hidden="true">↗</span>',
       '.hero .eyebrow': '<span></span> Koski Tl, Southwest Finland',
@@ -89,7 +137,7 @@ const pageTranslations = {
       '.hero-actions .button': 'Book your stay <span aria-hidden="true">↓</span>',
       '.intro-copy .section-kicker': '01 / Welcome',
       '.intro-copy h2': 'Welcome to Honkapirtin Piha<br />A home in the peace of the countryside.',
-      '.intro-copy > p:not(.section-kicker)': 'Honkapirtin Piha is much more to us than just a place to live. It is a home surrounded by a yard and garden that we have lovingly built over the years, a place where nature, country life and an unhurried pace are part of everyday life.',
+      '.intro-copy > p:not(.section-kicker)': 'Honkapirtin Piha is much more to us than just a place to live. It is a home surrounded by a yard and garden that we have lovingly built over the years — a place where nature, country life and an unhurried pace are part of everyday life.',
       '.welcome-details summary': 'Read more',
       '.welcome-body p': [
         'It all started with a summer cottage. Honkapirtin Piha was originally our family’s holiday retreat, where our children could grow up surrounded by nature. As the children grew older, we decided to make a bigger change and move here permanently. Since the original cottage was a small sauna cabin, we built a new log house in the yard. Honkapirtin Piha has been our permanent home since 2018.',
@@ -100,15 +148,15 @@ const pageTranslations = {
         'In 2024, we added a small garden sauna to the yard, and both we and our guests get to enjoy its warm steam and calm atmosphere.',
         'You are welcome to come to Honkapirtin Piha just as you are. There is no need to perform or accomplish anything here. You can stay overnight in the cabin, explore the grounds and garden, head out onto the forest trails, visit the lean-to shelter, grill sausages, take a dip in the pond, warm up in the sauna, or simply sit in total peace and take in the surrounding countryside.',
         'If you wish, you can also order breakfast, a light evening meal or soup from us. Together, we can tailor your stay to be just the way you want it.',
-        'Honkapirtin Piha is a small slice of countryside peace, an open yard and garden where you can pause for a while. We welcome you to join us and enjoy nature, the garden, the rural scenery, and the authentic atmosphere of the place.'
+        'Honkapirtin Piha is a small slice of countryside peace — an open yard and garden where you can pause for a while. We welcome you to join us and enjoy nature, the garden, the rural scenery, and the authentic atmosphere of the place.'
       ],
-      '.intro-note': 'Open<br /><strong>from March to October</strong>',
+      '.intro-note': 'Open in season<br /><strong>1 April – 30 September</strong><br />when the hosts are home',
       '.host-copy .section-kicker': '02 / The host',
       '.host-copy h2': 'I’m Tiinu, your hostess at Honkapirtin Piha.',
       '.host-copy p:not(.section-kicker)': [
         'I’m originally from Karelia, but I’ve made Southwest Finland my home. I’m someone who genuinely loves nature, meeting people, and trying out new things.',
-        'By nature, I’m an enthusiast and an explorer. Staying active, wandering in the forest, picking mushrooms, and riding my bike have always been part of who I am. At Honkapirtin Piha I’ve also come to love gardening.',
-        'My wish is for everyone who steps into our yard to feel warmly welcome and completely free to be themselves. Whether you want to chat, share a moment with others, or just enjoy some quiet time on your own, you’re free to do things your own way.',
+        "By nature, I’m an enthusiast and an explorer. Staying active, wandering in the forest, picking mushrooms, and riding my bike have always been part of who I am. At Honkapirtin Piha I've also come to love gardening.",
+        "My wish is for everyone who steps into our yard to feel warmly welcome and completely free to be themselves. Whether you want to chat, share a moment with others, or just enjoy some quiet time on your own—you're free to do things your own way.",
         'You can simply pause, enjoy the surrounding nature, sit back with a quiet cup of coffee, fry up a batch of pancakes, or just be. For me, that’s what creates the true magic of Honkapirtin Piha.'
       ],
       '.garden-copy .section-kicker': '03 / Around the pond',
@@ -132,7 +180,7 @@ const pageTranslations = {
       '.compact-stay .text-link': ['Book the hammock <span aria-hidden="true">↗</span>', 'Book the lean-to <span aria-hidden="true">↗</span>'],
       '.nearby-stay .section-kicker': 'A separate option nearby',
       '.nearby-stay h3': 'House in central Koski Tl',
-      '.nearby-stay p:not(.section-kicker)': 'There is also a house for rent in the town centre of Koski Tl. It is not located at Honkapirtin Piha, but may suit guests looking for a more private town stay.',
+      '.nearby-stay p:not(.section-kicker)': 'There is also a house for rent in the town centre of Koski TL. It is not located at Honkapirtin Piha, but may suit guests looking for a more private town stay.',
       '.nearby-stay .text-link': 'View the nearby house <span aria-hidden="true">↗</span>',
       '.reviews-summary .section-kicker': '05 / Guest notes',
       '.reviews-summary h2': 'Five stars for the little things.',
@@ -156,11 +204,48 @@ const pageTranslations = {
       '.social-row > span': 'Follow along',
       '.site-footer p:first-of-type': 'A small place in Koski Tl, Finland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
+    },
+    attributes: {
+      '.brand': { 'aria-label': 'Honkapirtin Piha home' },
+      '.main-nav': { 'aria-label': 'Main navigation' },
+      '#language-select': { 'aria-label': 'Choose language' },
+      '.hero-photo': { alt: 'Honkapirtin Piha Pond' },
+      '.map-embed': { title: 'Honkapirtin Piha location on Google Maps' },
+      '.host-carousel-slide': { alt: ['Tiinu at Honkapirtin Piha', 'Tiinu at Honkapirtin Piha', 'Tiinu at Honkapirtin Piha', 'Tiinu at Honkapirtin Piha'] },
+      '.garden-carousel': { 'aria-label': 'Photos of the summer cafe and garden' },
+      '.garden-carousel-slide': { alt: ['Honkapirtin Piha sign', 'Aitta and flag at Honkapirtin Piha', 'Cucumbers growing in the garden', 'Chives growing in the garden', 'Summer cafe at Honkapirtin Piha', 'Raspberries in the garden', 'Coffee break outdoors', 'Mushroom from the surrounding forest', 'Tomatoes growing in the garden', 'Flower in the garden', 'Sunset at Honkapirtin Piha', 'Summer squash growing in the garden'] },
+      '.compact-photo': { alt: ['Hammock at Honkapirtin Piha', 'Lean-to shelter at Honkapirtin Piha'] },
+      '.stars': { 'aria-label': '4.75 out of 5 stars' },
+      '.host-carousel': { 'aria-label': 'Photos of Tiinu' },
+      '.host-carousel [data-carousel-previous]': { 'aria-label': 'Previous photo' },
+      '.host-carousel-dots': { 'aria-label': 'Choose a photo' },
+      '.host-carousel .carousel-dot': { 'aria-label': ['Show photo 1', 'Show photo 2', 'Show photo 3', 'Show photo 4'] },
+      '.host-carousel [data-carousel-next]': { 'aria-label': 'Next photo' },
+      '.garden-carousel [data-garden-previous]': { 'aria-label': 'Previous garden photo' },
+      '.garden-carousel [data-garden-next]': { 'aria-label': 'Next garden photo' },
+      '.cabin-gallery': { 'aria-label': 'Photos of the summer cabin and its surroundings' },
+      '.cabin-gallery-thumb': { 'aria-label': ['View breakfast photo', 'View double room photo', 'View aitta photo', 'View small room photo', 'View outdoor kitchen photo', 'View sauna photo'] },
+      '.compact-photo-button': { 'aria-label': ['View larger hammock photo', 'View larger lean-to shelter photo'] },
+      '.review-features': { 'aria-label': 'Features guests mention most' },
+      '.cabin-lightbox-close': { 'aria-label': 'Close photo gallery' },
+      '.cabin-lightbox-content [data-cabin-previous]': { 'aria-label': 'Previous photo' },
+      '.cabin-lightbox-content [data-cabin-next]': { 'aria-label': 'Next photo' },
+      '.compact-lightbox-close': { 'aria-label': 'Close larger photo' }
     }
   },
   sv: {
     title: 'Honkapirtin Piha | En plats att stanna kvar på',
+    description: 'Njut av lugnt boende, sommarkafé och trädgård på Honkapirtin Piha i Koski Tl i Egentliga Finland.',
+    cabinImages: [
+      { alt: 'Frukost på Honkapirtin Piha', label: 'Frukost' },
+      { alt: 'Dubbelrum i sommarstugan', label: 'Dubbelrum' },
+      { alt: 'Bod vid Honkapirtin Piha', label: 'Bod' },
+      { alt: 'Litet rum i sommarstugan', label: 'Litet rum' },
+      { alt: 'Utekök på Honkapirtin Piha', label: 'Utekök' },
+      { alt: 'Bastu på Honkapirtin Piha', label: 'Bastu' }
+    ],
     html: {
+      '.language-picker .visually-hidden': 'Språk',
       '.main-nav a': ['Boende', 'Trädgården', 'Hitta hit'],
       '.nav-cta': 'Kontakta oss <span aria-hidden="true">↗</span>',
       '.hero .eyebrow': '<span></span> Koski Tl, sydvästra Finland',
@@ -236,11 +321,48 @@ const pageTranslations = {
       '.social-row > span': 'Följ oss',
       '.site-footer p:first-of-type': 'En liten plats i Koski Tl, Finland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
+    },
+    attributes: {
+      '.brand': { 'aria-label': 'Honkapirtin Pihas startsida' },
+      '.main-nav': { 'aria-label': 'Huvudmeny' },
+      '#language-select': { 'aria-label': 'Välj språk' },
+      '.hero-photo': { alt: 'Dammen vid Honkapirtin Piha' },
+      '.map-embed': { title: 'Honkapirtin Pihas plats på Google Maps' },
+      '.host-carousel-slide': { alt: ['Tiinu på Honkapirtin Piha', 'Tiinu på Honkapirtin Piha', 'Tiinu på Honkapirtin Piha', 'Tiinu på Honkapirtin Piha'] },
+      '.garden-carousel': { 'aria-label': 'Bilder av sommarkaféet och trädgården' },
+      '.garden-carousel-slide': { alt: ['Skylten vid Honkapirtin Piha', 'Bod och flagga vid Honkapirtin Piha', 'Gurkor som växer i trädgården', 'Gräslök som växer i trädgården', 'Sommarkaféet vid Honkapirtin Piha', 'Hallon i trädgården', 'Kaffepaus utomhus', 'Svamp från den närliggande skogen', 'Tomater som växer i trädgården', 'Blomma i trädgården', 'Solnedgång vid Honkapirtin Piha', 'Squash som växer i trädgården'] },
+      '.compact-photo': { alt: ['Hängmatta på Honkapirtin Piha', 'Vindskydd vid Honkapirtin Piha'] },
+      '.stars': { 'aria-label': '4,75 av 5 stjärnor' },
+      '.host-carousel': { 'aria-label': 'Bilder på Tiinu' },
+      '.host-carousel [data-carousel-previous]': { 'aria-label': 'Föregående bild' },
+      '.host-carousel-dots': { 'aria-label': 'Välj en bild' },
+      '.host-carousel .carousel-dot': { 'aria-label': ['Visa bild 1', 'Visa bild 2', 'Visa bild 3', 'Visa bild 4'] },
+      '.host-carousel [data-carousel-next]': { 'aria-label': 'Nästa bild' },
+      '.garden-carousel [data-garden-previous]': { 'aria-label': 'Föregående trädgårdsbild' },
+      '.garden-carousel [data-garden-next]': { 'aria-label': 'Nästa trädgårdsbild' },
+      '.cabin-gallery': { 'aria-label': 'Bilder av sommarstugan och dess omgivning' },
+      '.cabin-gallery-thumb': { 'aria-label': ['Visa frukostbild', 'Visa bild av dubbelrummet', 'Visa bild av boden', 'Visa bild av det lilla rummet', 'Visa bild av uteköket', 'Visa bastubild'] },
+      '.compact-photo-button': { 'aria-label': ['Visa större bild på hängmattan', 'Visa större bild på vindskyddet'] },
+      '.review-features': { 'aria-label': 'Det gästerna nämner oftast' },
+      '.cabin-lightbox-close': { 'aria-label': 'Stäng bildgalleriet' },
+      '.cabin-lightbox-content [data-cabin-previous]': { 'aria-label': 'Föregående bild' },
+      '.cabin-lightbox-content [data-cabin-next]': { 'aria-label': 'Nästa bild' },
+      '.compact-lightbox-close': { 'aria-label': 'Stäng den förstorade bilden' }
     }
   },
   de: {
     title: 'Honkapirtin Piha | Ein Ort zum Verweilen',
+    description: 'Erleben Sie ruhige Übernachtungen, ein Sommercafé und einen Garten in Honkapirtin Piha in Koski Tl, Finnland.',
+    cabinImages: [
+      { alt: 'Frühstück bei Honkapirtin Piha', label: 'Frühstück' },
+      { alt: 'Doppelzimmer in der Sommerhütte', label: 'Doppelzimmer' },
+      { alt: 'Scheune bei Honkapirtin Piha', label: 'Scheune' },
+      { alt: 'Kleines Zimmer in der Sommerhütte', label: 'Kleines Zimmer' },
+      { alt: 'Außenküche bei Honkapirtin Piha', label: 'Außenküche' },
+      { alt: 'Sauna bei Honkapirtin Piha', label: 'Sauna' }
+    ],
     html: {
+      '.language-picker .visually-hidden': 'Sprache',
       '.main-nav a': ['Übernachten', 'Der Garten', 'So finden Sie uns'],
       '.nav-cta': 'Kontakt aufnehmen <span aria-hidden="true">↗</span>',
       '.hero .eyebrow': '<span></span> Koski Tl, Südwestfinnland',
@@ -316,6 +438,33 @@ const pageTranslations = {
       '.social-row > span': 'Folgen Sie uns',
       '.site-footer p:first-of-type': 'Ein kleiner Ort in Koski Tl, Finnland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
+    },
+    attributes: {
+      '.brand': { 'aria-label': 'Honkapirtin Piha Startseite' },
+      '.main-nav': { 'aria-label': 'Hauptnavigation' },
+      '#language-select': { 'aria-label': 'Sprache auswählen' },
+      '.hero-photo': { alt: 'Teich bei Honkapirtin Piha' },
+      '.map-embed': { title: 'Standort von Honkapirtin Piha auf Google Maps' },
+      '.host-carousel-slide': { alt: ['Tiinu bei Honkapirtin Piha', 'Tiinu bei Honkapirtin Piha', 'Tiinu bei Honkapirtin Piha', 'Tiinu bei Honkapirtin Piha'] },
+      '.garden-carousel': { 'aria-label': 'Bilder vom Sommercafé und Garten' },
+      '.garden-carousel-slide': { alt: ['Schild von Honkapirtin Piha', 'Scheune und Flagge bei Honkapirtin Piha', 'Gurken im Garten', 'Schnittlauch im Garten', 'Sommercafé bei Honkapirtin Piha', 'Himbeeren im Garten', 'Kaffeepause im Freien', 'Pilz aus dem nahegelegenen Wald', 'Tomaten im Garten', 'Blume im Garten', 'Sonnenuntergang bei Honkapirtin Piha', 'Kürbis im Garten'] },
+      '.compact-photo': { alt: ['Hängematte bei Honkapirtin Piha', 'Schutzhütte bei Honkapirtin Piha'] },
+      '.stars': { 'aria-label': '4,75 von 5 Sternen' },
+      '.host-carousel': { 'aria-label': 'Fotos von Tiinu' },
+      '.host-carousel [data-carousel-previous]': { 'aria-label': 'Vorheriges Foto' },
+      '.host-carousel-dots': { 'aria-label': 'Foto auswählen' },
+      '.host-carousel .carousel-dot': { 'aria-label': ['Foto 1 anzeigen', 'Foto 2 anzeigen', 'Foto 3 anzeigen', 'Foto 4 anzeigen'] },
+      '.host-carousel [data-carousel-next]': { 'aria-label': 'Nächstes Foto' },
+      '.garden-carousel [data-garden-previous]': { 'aria-label': 'Vorheriges Gartenfoto' },
+      '.garden-carousel [data-garden-next]': { 'aria-label': 'Nächstes Gartenfoto' },
+      '.cabin-gallery': { 'aria-label': 'Fotos der Sommerhütte und ihrer Umgebung' },
+      '.cabin-gallery-thumb': { 'aria-label': ['Frühstücksfoto anzeigen', 'Foto des Doppelzimmers anzeigen', 'Foto der Scheune anzeigen', 'Foto des kleinen Zimmers anzeigen', 'Foto der Außenküche anzeigen', 'Saunafoto anzeigen'] },
+      '.compact-photo-button': { 'aria-label': ['Größeres Foto der Hängematte anzeigen', 'Größeres Foto der Schutzhütte anzeigen'] },
+      '.review-features': { 'aria-label': 'Am häufigsten von Gästen erwähnte Merkmale' },
+      '.cabin-lightbox-close': { 'aria-label': 'Fotogalerie schließen' },
+      '.cabin-lightbox-content [data-cabin-previous]': { 'aria-label': 'Vorheriges Foto' },
+      '.cabin-lightbox-content [data-cabin-next]': { 'aria-label': 'Nächstes Foto' },
+      '.compact-lightbox-close': { 'aria-label': 'Vergrößertes Foto schließen' }
     }
   }
 };
@@ -325,6 +474,9 @@ const applyPageLanguage = (language) => {
   const translation = pageTranslations[selected];
   document.documentElement.lang = selected;
   document.title = translation.title;
+  document.querySelector('meta[name="description"]').content = translation.description;
+  document.querySelector('meta[property="og:title"]').content = translation.title;
+  document.querySelector('meta[property="og:description"]').content = translation.description;
 
   Object.entries(translation.html).forEach(([selector, values]) => {
     const elements = document.querySelectorAll(selector);
@@ -332,6 +484,17 @@ const applyPageLanguage = (language) => {
     elements.forEach((element, index) => {
       const value = content[index] ?? content[content.length - 1];
       element.innerHTML = value.replace('{year}', new Date().getFullYear());
+    });
+  });
+
+  Object.entries(translation.attributes).forEach(([selector, attributes]) => {
+    const elements = document.querySelectorAll(selector);
+    Object.entries(attributes).forEach(([attribute, values]) => {
+      const content = Array.isArray(values) ? values : [values];
+      elements.forEach((element, index) => {
+        const value = content[index] ?? content[content.length - 1];
+        element.setAttribute(attribute, value);
+      });
     });
   });
 

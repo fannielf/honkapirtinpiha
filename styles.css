@@ -106,12 +106,14 @@ h1 em { color: var(--moss); font-style: italic; }
 .garden-reservation h3 { font-size: 26px; margin-bottom: 10px; }
 .garden-reservation p:not(.section-kicker) { font-size: 14px; margin: 0 0 18px; max-width: 500px; }
 .visit-band { background: var(--forest); color: var(--paper); padding: 90px 0; }
-.visit-grid { align-items: end; display: flex; justify-content: space-between; }
+.visit-grid { align-items: end; display: grid; gap: 35px; grid-template-columns: minmax(0, 1fr) auto; }
 .visit-grid .section-kicker { color: var(--peach); }
 .visit-grid h2 { margin-bottom: 24px; }
 .visit-grid p:not(.section-kicker) { margin: 0; max-width: 450px; }
 .map-link { align-items: center; border-bottom: 1px solid rgba(251,250,246,.45); display: flex; font-size: 13px; font-weight: 700; gap: 70px; padding-bottom: 8px; }
 .map-link strong { color: var(--peach); font-size: 20px; }
+.map-embed-frame { grid-column: 1 / -1; height: clamp(320px, 55vw, 560px); width: 100%; }
+.map-embed { border: 0; display: block; height: 100%; width: 100%; }
 .reviews { display: grid; gap: 75px; grid-template-columns: .75fr 1.25fr; padding: 60px 0 100px; }
 .reviews-summary h2 { font-size: clamp(2.5rem, 4vw, 4.2rem); }
 .reviews-summary > p:not(.section-kicker) { margin: 28px 0 30px; max-width: 390px; }
