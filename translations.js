@@ -1,7 +1,7 @@
 const pageTranslations = {
   fi: {
     title: 'Honkapirtin Piha | Majoitusta ja puutarha Koskella',
-    description: 'Honkapirtin Piha tarjoaa rauhallista majoitusta, kesäkahvilan ja puutarhaelämyksiä Koskella Tl, Varsinais-Suomessa.',
+    description: 'Honkapirtin Piha tarjoaa rauhallista majoitusta, kesäkahvilan ja puutarhaelämyksiä Koskella\u00a0Tl, Varsinais-Suomessa.',
     cabinImages: [
       { alt: 'Aamiainen Honkapirtin Pihalla', label: 'Aamiainen' },
       { alt: 'Kahden hengen huone kesämökissä', label: 'Kahden hengen huone' },
@@ -14,7 +14,7 @@ const pageTranslations = {
       '.language-picker .visually-hidden': 'Kieli',
       '.main-nav a': ['Majoitus', 'Puutarha', 'Näin löydät meidät'],
       '.nav-cta': 'Ota yhteyttä <span aria-hidden="true">↗</span>',
-      '.hero .eyebrow': '<span></span> Koski Tl, Lounais-Suomi',
+      '.hero .eyebrow': '<span></span> Koski&nbsp;Tl, Lounais-Suomi',
       '.hero h1': 'Honkapirtin Pihalla<br /><em>on tilaa hengittää.</em>',
       '.hero-intro': 'Kotoisa kesämajoitus, kahvila, lampi ja puutarha suomalaisella maaseudulla. Tule yöksi, kahville ja viivy rauhassa.',
       '.hero-actions .button': 'Varaa majoitus <span aria-hidden="true">↓</span>',
@@ -62,8 +62,8 @@ const pageTranslations = {
       '.compact-stay .card-content p': ['Kevyt tapa yöpyä ja tuntea puutarha läheltä.', 'Suojaisa paikka vieraille, jotka haluavat ulkoilman osaksi huonettaan.'],
       '.compact-stay .text-link': ['Varaa riippumatto <span aria-hidden="true">↗</span>', 'Varaa laavu <span aria-hidden="true">↗</span>'],
       '.nearby-stay .section-kicker': 'Erillinen vaihtoehto lähellä',
-      '.nearby-stay h3': 'Talo Kosken Tl keskustassa',
-      '.nearby-stay p:not(.section-kicker)': 'Kosken Tl keskustassa on myös vuokrattava talo. Se ei sijaitse Honkapirtillä, mutta voi sopia vieraille, jotka etsivät yksityisempää majoitusta taajamasta.',
+      '.nearby-stay h3': 'Talo Kosken&nbsp;Tl keskustassa',
+      '.nearby-stay p:not(.section-kicker)': 'Kosken&nbsp;Tl keskustassa on myös vuokrattava talo. Se ei sijaitse Honkapirtillä, mutta voi sopia vieraille, jotka etsivät yksityisempää majoitusta taajamasta.',
       '.nearby-stay .text-link': 'Katso lähellä sijaitseva talo <span aria-hidden="true">↗</span>',
       '.reviews-summary .section-kicker': '05 / Vieraiden kokemuksia',
       '.reviews-summary h2': 'Pienet asiat saavat viisi tähteä.',
@@ -77,7 +77,7 @@ const pageTranslations = {
       '.review-quote footer span': ['Elokuu 2026 · yksi yö', 'Heinäkuu 2026 · yksi yö', 'Heinäkuu 2025 · yksi yö', 'Huhtikuu 2025 · yksi yö'],
       '.visit-grid .section-kicker': '06 / Löydä tänne',
       '.visit-grid h2': 'Tule maaseudun rauhaan.',
-      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha sijaitsee osoitteessa Kranintie 211 Koskella Tl, Varsinais-Suomessa.',
+      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha sijaitsee osoitteessa Kranintie 211 Koskella&nbsp;Tl, Varsinais-Suomessa.',
       '.map-link span': 'Avaa Google Mapsissa',
       '.contact-copy .section-kicker': '07 / Ota yhteyttä',
       '.contact-copy h2': 'Odotamme juuri sinua.',
@@ -85,7 +85,7 @@ const pageTranslations = {
       '.contact-details > a:first-child span': 'Puhelin',
       '.contact-details > a:nth-child(2) span': 'Sähköposti',
       '.social-row > span': 'Seuraa meitä',
-      '.site-footer p:first-of-type': 'Pieni paikka Koskella Tl, Suomessa.',
+      '.site-footer p:first-of-type': 'Pieni paikka Koskella&nbsp;Tl, Suomessa.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
     },
     attributes: {
@@ -118,7 +118,7 @@ const pageTranslations = {
   },
   en: {
     title: 'Honkapirtin Piha | A slower place to stay',
-    description: 'Enjoy a peaceful stay, summer cafe and garden at Honkapirtin Piha in Koski Tl, Southwest Finland.',
+    description: 'Enjoy a peaceful stay, summer cafe and garden at Honkapirtin Piha in Koski\u00a0Tl, Southwest Finland.',
     cabinImages: [
       { alt: 'Breakfast at Honkapirtin Piha', label: 'Breakfast' },
       { alt: 'Double room in the summer cabin', label: 'Double room' },
@@ -131,7 +131,7 @@ const pageTranslations = {
       '.language-picker .visually-hidden': 'Language',
       '.main-nav a': ['Stay', 'The Garden', 'How to find us'],
       '.nav-cta': 'Get in touch <span aria-hidden="true">↗</span>',
-      '.hero .eyebrow': '<span></span> Koski Tl, Southwest Finland',
+      '.hero .eyebrow': '<span></span> Koski&nbsp;Tl, Southwest Finland',
       '.hero h1': 'A little garden<br /><em>with room to breathe.</em>',
       '.hero-intro': 'A homely summer stay, cafe and garden around a pond in the Finnish countryside. Come for a night, linger for the quiet.',
       '.hero-actions .button': 'Book your stay <span aria-hidden="true">↓</span>',
@@ -179,8 +179,8 @@ const pageTranslations = {
       '.compact-stay .card-content p': ['For a lighter footprint and a closer feel for the garden.', 'A sheltered spot for guests who want the outdoors to be part of the room.'],
       '.compact-stay .text-link': ['Book the hammock <span aria-hidden="true">↗</span>', 'Book the lean-to <span aria-hidden="true">↗</span>'],
       '.nearby-stay .section-kicker': 'A separate option nearby',
-      '.nearby-stay h3': 'House in central Koski Tl',
-      '.nearby-stay p:not(.section-kicker)': 'There is also a house for rent in the town centre of Koski TL. It is not located at Honkapirtin Piha, but may suit guests looking for a more private town stay.',
+      '.nearby-stay h3': 'House in central Koski&nbsp;Tl',
+      '.nearby-stay p:not(.section-kicker)': 'There is also a house for rent in the town centre of Koski&nbsp;TL. It is not located at Honkapirtin Piha, but may suit guests looking for a more private town stay.',
       '.nearby-stay .text-link': 'View the nearby house <span aria-hidden="true">↗</span>',
       '.reviews-summary .section-kicker': '05 / Guest notes',
       '.reviews-summary h2': 'Five stars for the little things.',
@@ -194,7 +194,7 @@ const pageTranslations = {
       '.review-quote footer span': ['August 2026 · Stayed one night', 'July 2026 · Stayed one night', 'July 2025 · Stayed one night', 'April 2025 · Stayed one night'],
       '.visit-grid .section-kicker': '06 / Find your way here',
       '.visit-grid h2': 'Come for the countryside.',
-      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha is located at Kranintie 211 in Koski Tl, in the Varsinais-Suomi region of Finland.',
+      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha is located at Kranintie 211 in Koski&nbsp;Tl, in the Varsinais-Suomi region of Finland.',
       '.map-link span': 'Open in Google Maps',
       '.contact-copy .section-kicker': '07 / Say hello',
       '.contact-copy h2': 'We’d love to hear from you.',
@@ -202,7 +202,7 @@ const pageTranslations = {
       '.contact-details > a:first-child span': 'Phone',
       '.contact-details > a:nth-child(2) span': 'Email',
       '.social-row > span': 'Follow along',
-      '.site-footer p:first-of-type': 'A small place in Koski Tl, Finland.',
+      '.site-footer p:first-of-type': 'A small place in Koski&nbsp;Tl, Finland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
     },
     attributes: {
@@ -235,7 +235,7 @@ const pageTranslations = {
   },
   sv: {
     title: 'Honkapirtin Piha | En plats att stanna kvar på',
-    description: 'Njut av lugnt boende, sommarkafé och trädgård på Honkapirtin Piha i Koski Tl i Egentliga Finland.',
+    description: 'Njut av lugnt boende, sommarkafé och trädgård på Honkapirtin Piha i Koski\u00a0Tl i Egentliga Finland.',
     cabinImages: [
       { alt: 'Frukost på Honkapirtin Piha', label: 'Frukost' },
       { alt: 'Dubbelrum i sommarstugan', label: 'Dubbelrum' },
@@ -248,7 +248,7 @@ const pageTranslations = {
       '.language-picker .visually-hidden': 'Språk',
       '.main-nav a': ['Boende', 'Trädgården', 'Hitta hit'],
       '.nav-cta': 'Kontakta oss <span aria-hidden="true">↗</span>',
-      '.hero .eyebrow': '<span></span> Koski Tl, sydvästra Finland',
+      '.hero .eyebrow': '<span></span> Koski&nbsp;Tl, sydvästra Finland',
       '.hero h1': 'En liten trädgård<br /><em>med plats att andas.</em>',
       '.hero-intro': 'Ett hemtrevligt sommarboende, kafé och en trädgård kring en damm på den finska landsbygden. Kom för en natt och stanna i lugnet.',
       '.hero-actions .button': 'Boka din vistelse <span aria-hidden="true">↓</span>',
@@ -296,8 +296,8 @@ const pageTranslations = {
       '.compact-stay .card-content p': ['För en enklare vistelse och en nära kontakt med trädgården.', 'En skyddad plats för gäster som vill ha naturen som en del av rummet.'],
       '.compact-stay .text-link': ['Boka hängmattan <span aria-hidden="true">↗</span>', 'Boka vindskyddet <span aria-hidden="true">↗</span>'],
       '.nearby-stay .section-kicker': 'Ett separat alternativ i närheten',
-      '.nearby-stay h3': 'Hus i centrala Koski Tl',
-      '.nearby-stay p:not(.section-kicker)': 'Det finns också ett hus att hyra i centrala Koski Tl. Det ligger inte på Honkapirtin Piha, men kan passa gäster som söker ett mer privat boende i centrum.',
+      '.nearby-stay h3': 'Hus i centrala Koski&nbsp;Tl',
+      '.nearby-stay p:not(.section-kicker)': 'Det finns också ett hus att hyra i centrala Koski&nbsp;Tl. Det ligger inte på Honkapirtin Piha, men kan passa gäster som söker ett mer privat boende i centrum.',
       '.nearby-stay .text-link': 'Se det närbelägna huset <span aria-hidden="true">↗</span>',
       '.reviews-summary .section-kicker': '05 / Gästernas ord',
       '.reviews-summary h2': 'Fem stjärnor för de små sakerna.',
@@ -311,7 +311,7 @@ const pageTranslations = {
       '.review-quote footer span': ['Augusti 2026 · en natt', 'Juli 2026 · en natt', 'Juli 2025 · en natt', 'April 2025 · en natt'],
       '.visit-grid .section-kicker': '06 / Hitta hit',
       '.visit-grid h2': 'Kom till landsbygden.',
-      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha ligger på Kranintie 211 i Koski Tl i Egentliga Finland.',
+      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha ligger på Kranintie 211 i Koski&nbsp;Tl i Egentliga Finland.',
       '.map-link span': 'Öppna i Google Maps',
       '.contact-copy .section-kicker': '07 / Säg hej',
       '.contact-copy h2': 'Vi hör gärna från dig.',
@@ -319,7 +319,7 @@ const pageTranslations = {
       '.contact-details > a:first-child span': 'Telefon',
       '.contact-details > a:nth-child(2) span': 'E-post',
       '.social-row > span': 'Följ oss',
-      '.site-footer p:first-of-type': 'En liten plats i Koski Tl, Finland.',
+      '.site-footer p:first-of-type': 'En liten plats i Koski&nbsp;Tl, Finland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
     },
     attributes: {
@@ -352,7 +352,7 @@ const pageTranslations = {
   },
   de: {
     title: 'Honkapirtin Piha | Ein Ort zum Verweilen',
-    description: 'Erleben Sie ruhige Übernachtungen, ein Sommercafé und einen Garten in Honkapirtin Piha in Koski Tl, Finnland.',
+    description: 'Erleben Sie ruhige Übernachtungen, ein Sommercafé und einen Garten in Honkapirtin Piha in Koski\u00a0Tl, Finnland.',
     cabinImages: [
       { alt: 'Frühstück bei Honkapirtin Piha', label: 'Frühstück' },
       { alt: 'Doppelzimmer in der Sommerhütte', label: 'Doppelzimmer' },
@@ -365,7 +365,7 @@ const pageTranslations = {
       '.language-picker .visually-hidden': 'Sprache',
       '.main-nav a': ['Übernachten', 'Der Garten', 'So finden Sie uns'],
       '.nav-cta': 'Kontakt aufnehmen <span aria-hidden="true">↗</span>',
-      '.hero .eyebrow': '<span></span> Koski Tl, Südwestfinnland',
+      '.hero .eyebrow': '<span></span> Koski&nbsp;Tl, Südwestfinnland',
       '.hero h1': 'Ein kleiner Garten<br /><em>mit Raum zum Aufatmen.</em>',
       '.hero-intro': 'Eine gemütliche Sommerunterkunft, ein Café und ein Garten an einem Teich in der finnischen Landschaft. Verbringen Sie eine Nacht und finden Sie Ruhe.',
       '.hero-actions .button': 'Aufenthalt buchen <span aria-hidden="true">↓</span>',
@@ -413,8 +413,8 @@ const pageTranslations = {
       '.compact-stay .card-content p': ['Für einen leichten Aufenthalt mit engem Kontakt zur Natur.', 'Ein geschützter Ort für Gäste, die die Natur zum Teil ihres Zimmers machen möchten.'],
       '.compact-stay .text-link': ['Hängematte buchen <span aria-hidden="true">↗</span>', 'Schutzhütte buchen <span aria-hidden="true">↗</span>'],
       '.nearby-stay .section-kicker': 'Eine separate Möglichkeit in der Nähe',
-      '.nearby-stay h3': 'Haus im Zentrum von Koski Tl',
-      '.nearby-stay p:not(.section-kicker)': 'Im Zentrum von Koski Tl gibt es auch ein Haus zur Miete. Es liegt nicht bei Honkapirtin Piha, eignet sich aber für Gäste, die eine größer und private Unterkunft im Ort vorziehen.',
+      '.nearby-stay h3': 'Haus im Zentrum von Koski&nbsp;Tl',
+      '.nearby-stay p:not(.section-kicker)': 'Im Zentrum von Koski&nbsp;Tl gibt es auch ein Haus zur Miete. Es liegt nicht bei Honkapirtin Piha, eignet sich aber für Gäste, die eine größer und private Unterkunft im Ort vorziehen.',
       '.nearby-stay .text-link': 'Haus in der Nähe ansehen <span aria-hidden="true">↗</span>',
       '.reviews-summary .section-kicker': '05 / Gästestimmen',
       '.reviews-summary h2': 'Fünf Sterne für die kleinen Dinge.',
@@ -428,7 +428,7 @@ const pageTranslations = {
       '.review-quote footer span': ['August 2026 · eine Nacht', 'Juli 2026 · eine Nacht', 'Juli 2025 · eine Nacht', 'April 2025 · eine Nacht'],
       '.visit-grid .section-kicker': '06 / So finden Sie uns',
       '.visit-grid h2': 'Kommen Sie zu uns aufs Land.',
-      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha liegt in der Kranintie 211 in Koski Tl in der Region Varsinais-Suomi, Finnland.',
+      '.visit-grid p:not(.section-kicker)': 'Honkapirtin Piha liegt in der Kranintie 211 in Koski&nbsp;Tl in der Region Varsinais-Suomi, Finnland.',
       '.map-link span': 'In Google Maps öffnen',
       '.contact-copy .section-kicker': '07 / Hallo sagen',
       '.contact-copy h2': 'Wir freuen uns auf Sie.',
@@ -436,7 +436,7 @@ const pageTranslations = {
       '.contact-details > a:first-child span': 'Telefon',
       '.contact-details > a:nth-child(2) span': 'E-Mail',
       '.social-row > span': 'Folgen Sie uns',
-      '.site-footer p:first-of-type': 'Ein kleiner Ort in Koski Tl, Finnland.',
+      '.site-footer p:first-of-type': 'Ein kleiner Ort in Koski&nbsp;Tl, Finnland.',
       '.site-footer p:last-of-type': '© <span id="year"></span> Honkapirtin Piha'
     },
     attributes: {
